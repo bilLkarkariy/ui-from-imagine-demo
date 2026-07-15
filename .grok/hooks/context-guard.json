@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|bash|Shell|shell|run_terminal_command|run_terminal_cmd|terminal_command|Read|read|read_file|ReadFile|ListDir|list_dir|Glob|glob|Grep|grep|search_tool)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bin/context-guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

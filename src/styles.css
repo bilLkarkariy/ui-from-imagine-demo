@@ -1,0 +1,7 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e8eaed;
+  background: #0b0d10;
+}
+body { margin: 0; }
+.app { padding: 2rem; }
